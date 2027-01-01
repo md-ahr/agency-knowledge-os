@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules
+.next
+out
+dist
+build
+coverage
+.turbo
+.vercel
+
+# Lockfile
+pnpm-lock.yaml
+
+# Environment files
+.env
+.env.*
+
+# Binary and data assets
+docs/images
+evals/*.jsonl
+evals/*.csv
+*.tsbuildinfo
+next-env.d.ts
+
+# Agent configuration (generated/managed files)
+.commandcode

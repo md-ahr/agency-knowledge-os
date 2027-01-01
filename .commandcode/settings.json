@@ -1,0 +1,107 @@
+{
+  "permissions": {
+    "allow": [
+      "Shell(pnpm run lint)",
+      "Shell(pnpm run check-types)",
+      "Shell(pnpm run build)",
+      "Shell(pnpm run format)",
+      "Shell(pnpm infra:*)",
+      "Shell(pnpm dev)",
+      "Shell(pnpm test:*)",
+      "Shell(git status:*)",
+      "Shell(git log:*)",
+      "Shell(git diff:*)",
+      "Shell(chmod +x .commandcode/hooks/*)",
+      "mcp__postgres-demo__*"
+    ],
+    "ask": [
+      "Shell(git push:*)",
+      "Shell(git pull:*)",
+      "Shell(git commit:*)",
+      "Edit(package.json)",
+      "Edit(pnpm-lock.yaml)",
+      "Edit(pnpm-workspace.yaml)"
+    ],
+    "deny": [
+      "Shell(git push --force*)",
+      "Shell(git reset --hard*)",
+      "Shell(git clean -*)",
+      "Shell(git checkout -- .)",
+      "Read(.env)",
+      "Read(.env.local)",
+      "Read(.env.development.local)",
+      "Read(.env.test.local)",
+      "Read(.env.production.local)",
+      "Read(**/.env)",
+      "Read(secrets/**)",
+      "Read(**/*.pem)",
+      "Read(**/*.key)",
+      "Read(**/id_rsa*)",
+      "Read(**/id_ed25519*)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.gnupg/**)",
+      "Edit(.git/**)",
+      "Edit(.ssh/**)",
+      "Edit(node_modules/**)",
+      "Edit(packages/database/migrations/meta/**)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "shell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./.commandcode/hooks/block-destructive.sh",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "matcher": "read|write|edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./.commandcode/hooks/block-secrets.sh",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "matcher": "write|edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./.commandcode/hooks/protect-migrations.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "write|edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./.commandcode/hooks/posttooluse-format.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./.commandcode/hooks/quality-gate.sh",
+            "timeout": 600
+          }
+        ]
+      }
+    ]
+  }
+}

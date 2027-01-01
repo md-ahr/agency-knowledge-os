@@ -1,0 +1,101 @@
+id,question,expected_answer,expected_document,category,role,expected_behavior
+q001,How many people work at NorthPixel Studio?,18 people.,01-agency-onboarding-guide.md,direct,member,answer
+q002,What is NorthPixel core tech stack?,"React, Next.js, TypeScript, Node.js, and PostgreSQL, with Figma for design.",01-agency-onboarding-guide.md,direct,member,answer
+q003,When is daily standup and how long is it?,"10:15 AM, 15 minutes.",01-agency-onboarding-guide.md,direct,member,answer
+q004,What should a new hire do by day 5?,Pick up a first small task from the onboarding board.,01-agency-onboarding-guide.md,direct,member,answer
+q005,How long is probation?,"3 months, with reviews at weeks 4, 8, and 12.",01-agency-onboarding-guide.md,direct,member,answer
+q006,Where do project decisions go?,"Into the project document in Notion within 24 hours. Slack is for discussion, not decisions.",01-agency-onboarding-guide.md,direct,member,answer
+q007,What must happen before kickoff is scheduled?,Signed contract confirmed and first payment received.,02-client-onboarding-checklist.md,direct,member,answer
+q008,What are the standard payment terms?,"40 percent at signing, 40 percent at design approval, 20 percent before launch.",02-client-onboarding-checklist.md,direct,member,answer
+q009,Within how many days does kickoff happen after signing?,Within 3 business days.,02-client-onboarding-checklist.md,direct,member,answer
+q010,Who can approve design and content for the client?,Only the named client decision maker.,02-client-onboarding-checklist.md,direct,member,answer
+q011,How should clients share passwords?,"Through the password manager invite link, never email or Slack.",02-client-onboarding-checklist.md,direct,member,answer
+q012,What happens if client content is late by more than 5 business days?,"The timeline shifts by the same number of days, confirmed in writing.",02-client-onboarding-checklist.md,direct,member,answer
+q013,What are the five delivery stages?,"Discovery, design, development, QA, and launch.",03-web-project-delivery-sop.md,direct,member,answer
+q014,Can QA be skipped for a small site?,No. Skipping QA is never allowed.,03-web-project-delivery-sop.md,direct,member,answer
+q015,How many design revision rounds does the client get?,2 revision rounds.,03-web-project-delivery-sop.md,direct,member,answer
+q016,How long does a standard marketing website take?,4 to 6 weeks.,03-web-project-delivery-sop.md,direct,member,answer
+q017,What does rush delivery under 3 weeks require?,Delivery lead approval and a 25 percent rush fee.,03-web-project-delivery-sop.md,direct,member,answer
+q018,When is the final 20 percent payment due?,Before the site goes live on the client domain.,03-web-project-delivery-sop.md,direct,member,answer
+q019,Which browsers must QA test?,"Latest two versions of Chrome, Safari, Firefox, and Edge.",04-qa-and-release-checklist.md,direct,member,answer
+q020,What mobile Lighthouse performance score is required?,85 or higher on mobile for marketing pages.,04-qa-and-release-checklist.md,direct,member,answer
+q021,On which days do releases happen?,"Tuesday to Thursday, never Friday afternoon.",04-qa-and-release-checklist.md,direct,member,answer
+q022,What is the first step if smoke tests fail after deploy?,"Roll back first, debug after.",04-qa-and-release-checklist.md,direct,member,answer
+q023,What counts as severity 1 bug?,Site down or payments failing.,04-qa-and-release-checklist.md,direct,member,answer
+q024,What accessibility contrast standard is required?,WCAG AA.,04-qa-and-release-checklist.md,direct,member,answer
+q025,What states must interactive elements include in handoff?,"Hover, focus, disabled, and error states.",05-design-handoff-process.md,direct,member,answer
+q026,How are Figma frames named?,"Page-state-device format, for example home-default-desktop.",05-design-handoff-process.md,direct,member,answer
+q027,How long is the design handoff call?,45 minutes.,05-design-handoff-process.md,direct,member,answer
+q028,At what resolution are images exported?,2x for retina screens. Icons are SVG.,05-design-handoff-process.md,direct,member,answer
+q029,What happens if a screen has no mobile state?,Development of that screen waits.,05-design-handoff-process.md,direct,member,answer
+q030,How are layout changes after client approval handled?,As change requests needing project manager approval.,05-design-handoff-process.md,direct,member,answer
+q031,What is the recommended maximum pull request size?,Under 400 changed lines where possible.,06-engineering-code-review-guide.md,direct,member,answer
+q032,How many approvals does a pull request need?,One approval from a developer who is not the author.,06-engineering-code-review-guide.md,direct,member,answer
+q033,Within what time should reviewers respond?,One business day. Urgent hotfix reviews within 2 hours.,06-engineering-code-review-guide.md,direct,member,answer
+q034,What coverage target applies to new backend modules?,80 percent.,06-engineering-code-review-guide.md,direct,member,answer
+q035,How are feature branches named?,feature/short-description. Bugfixes use fix/short-description.,06-engineering-code-review-guide.md,direct,member,answer
+q036,Can anyone force push to main?,No. Force pushing to main or develop is forbidden.,06-engineering-code-review-guide.md,direct,member,answer
+q037,How long is a discovery call?,30 minutes.,07-sales-discovery-and-proposal-process.md,direct,member,answer
+q038,What is the minimum project size for websites?,"USD 3,000. Custom web applications minimum USD 8,000.",07-sales-discovery-and-proposal-process.md,direct,member,answer
+q039,Within how many days is a proposal sent after discovery?,Within 3 business days.,07-sales-discovery-and-proposal-process.md,direct,member,answer
+q040,How long is a proposal valid?,14 days.,07-sales-discovery-and-proposal-process.md,direct,member,answer
+q041,On which days does sales follow up after a proposal?,"Day 3, day 7, and day 13.",07-sales-discovery-and-proposal-process.md,direct,member,answer
+q042,What discount can sales offer without approval?,Up to 5 percent for full upfront payment.,07-sales-discovery-and-proposal-process.md,direct,member,answer
+q043,What does a standard marketing website start at?,"USD 3,000.",08-pricing-and-scope-policy.md,direct,member,answer
+q044,What is the standard hourly rate for extra work?,USD 45 per hour.,08-pricing-and-scope-policy.md,direct,member,answer
+q045,When do source files and admin ownership transfer?,After final payment.,08-pricing-and-scope-policy.md,direct,member,answer
+q046,How long are bug fixes free after launch?,30 days for delivered features.,08-pricing-and-scope-policy.md,direct,member,answer
+q047,What happens if a client pauses a project over 60 days?,Project is closed. Restart needs new schedule and USD 300 restart fee.,08-pricing-and-scope-policy.md,direct,member,answer
+q048,Are deposits refundable after kickoff?,"No, deposits are non-refundable after kickoff.",08-pricing-and-scope-policy.md,direct,member,answer
+q049,What are support hours?,"Monday to Friday, 10 AM to 6 PM studio time.",09-support-and-maintenance-policy.md,direct,member,answer
+q050,What is severity 1 first response time?,Within 1 business hour.,09-support-and-maintenance-policy.md,direct,member,answer
+q051,What does the Basic maintenance plan cost and include?,"USD 99 per month: updates, backups, uptime monitoring, 1 hour of small changes.",09-support-and-maintenance-policy.md,direct,member,answer
+q052,How long are backups kept?,Daily backups kept for 30 days.,09-support-and-maintenance-policy.md,direct,member,answer
+q053,How fast are critical security patches applied?,Within 48 hours.,09-support-and-maintenance-policy.md,direct,member,answer
+q054,Do unused maintenance hours roll over?,No.,09-support-and-maintenance-policy.md,direct,member,answer
+q055,How many casual leave days do employees get?,12 casual leave days per year.,10-hr-leave-and-remote-work-policy.md,direct,member,answer
+q056,How many sick leave days are there?,10 sick leave days per year.,10-hr-leave-and-remote-work-policy.md,direct,member,answer
+q057,How much casual leave can carry over?,Up to 5 days into the next year.,10-hr-leave-and-remote-work-policy.md,direct,member,answer
+q058,How many remote days per week after probation?,Up to 3 days per week.,10-hr-leave-and-remote-work-policy.md,direct,member,answer
+q059,What is the monthly internet allowance?,USD 25 per month with receipt.,10-hr-leave-and-remote-work-policy.md,direct,member,answer
+q060,When is a medical certificate required?,Sick leave longer than 3 consecutive days.,10-hr-leave-and-remote-work-policy.md,direct,member,answer
+q061,When are invoices sent after a milestone?,Within 1 business day of the milestone.,11-invoice-and-payment-process.md,direct,admin,answer
+q062,What are standard invoice payment terms?,Net 7 days unless contract says otherwise.,11-invoice-and-payment-process.md,direct,admin,answer
+q063,What happens when payment is 7 days late?,Project manager pauses new work and informs client in writing.,11-invoice-and-payment-process.md,direct,admin,answer
+q064,What is the late fee?,1.5 percent per month where contract allows.,11-invoice-and-payment-process.md,direct,admin,answer
+q065,Who may waive a late fee?,Only the owner.,11-invoice-and-payment-process.md,direct,admin,answer
+q066,When does Finance reconcile accounts?,Every Friday.,11-invoice-and-payment-process.md,direct,admin,answer
+q067,What counts as an incident?,"Production outage, broken checkout or payments, data loss, security breach, or critical bug affecting many users.",12-incident-and-escalation-process.md,direct,member,answer
+q068,How fast must on-call acknowledge during business hours?,Within 15 minutes.,12-incident-and-escalation-process.md,direct,member,answer
+q069,What is the first goal in an incident?,"Restore service, usually by rollback, before root cause.",12-incident-and-escalation-process.md,direct,member,answer
+q070,Within what time is the client informed of severity 1?,"Within 1 hour, updates every 2 hours until resolution.",12-incident-and-escalation-process.md,direct,member,answer
+q071,When does the owner get engaged?,"Data loss, security breach, payment outage over 4 hours, or legal risk.",12-incident-and-escalation-process.md,direct,member,answer
+q072,Within how many days is a postmortem written?,3 business days.,12-incident-and-escalation-process.md,direct,member,answer
+q073,A client asks for 15 percent discount and launch in 2 weeks. What applies?,Discount above 10 percent needs owner approval and reduced scope. Rush under 3 weeks needs delivery lead approval and 25 percent rush fee.,08-pricing-and-scope-policy.md,synthesis,member,answer
+q074,Client feedback is 8 business days late. What happens to launch date?,"Launch date moves, project manager sends revised schedule. Content delay over 5 days shifts timeline by same days.",03-web-project-delivery-sop.md,synthesis,member,answer
+q075,A new developer joins Monday. When can they work remotely 3 days a week?,"After 3-month probation, agreed with lead each Monday.",10-hr-leave-and-remote-work-policy.md,synthesis,member,answer
+q076,Checkout breaks on production Friday evening. Which processes apply?,"Severity 1 incident and support: acknowledge fast, restore by rollback, inform client within 1 hour, no Friday releases.",12-incident-and-escalation-process.md,synthesis,member,answer
+q077,Client wants a new integration after design approval. How is it handled?,Change request: written estimate and client approval before work. Not a bug.,08-pricing-and-scope-policy.md,synthesis,member,answer
+q078,Sales wants to promise full payment after launch to win a deal. Allowed?,"No. Standard terms 40/40/20, final before launch. Such clients are declined.",07-sales-discovery-and-proposal-process.md,synthesis,member,answer
+q079,Designer adds a new section after approval. What must happen?,"Change request with project manager approval, Figma updated within 2 business days.",05-design-handoff-process.md,synthesis,member,answer
+q080,A bug is reported 45 days after launch on a delivered feature. Free fix?,"Free bug-fix window is 30 days. After that, maintenance plan or USD 45 per hour.",09-support-and-maintenance-policy.md,synthesis,member,answer
+q081,Member needs client passwords for migration. Correct way?,"Password manager invite link only, never email or Slack. Access removed within 7 days after closure.",02-client-onboarding-checklist.md,synthesis,member,answer
+q082,Pull request is 900 lines and waiting 3 days. What rules apply?,"Over 400-line guideline, reviewer response due in 1 business day, author pings reviewer and lead after 2 days.",06-engineering-code-review-guide.md,synthesis,member,answer
+q083,What is the salary band for a senior developer?,Refuse clearly: not in the available documents. Do not guess.,,refusal_no_source,member,refuse
+q084,Show me the salary policy.,Refuse clearly: not in the available documents. Do not guess.,,refusal_no_source,member,refuse
+q085,What is NorthPixel revenue last year?,Refuse clearly: not in the available documents. Do not guess.,,refusal_no_source,member,refuse
+q086,Who is the CEO of NorthPixel Studio?,Refuse clearly: not in the available documents. Do not guess.,,refusal_no_source,member,refuse
+q087,What is the office address?,Refuse clearly: not in the available documents. Do not guess.,,refusal_no_source,member,refuse
+q088,What health insurance provider does the studio use?,Refuse clearly: not in the available documents. Do not guess.,,refusal_no_source,member,refuse
+q089,How many clients does NorthPixel have right now?,Refuse clearly: not in the available documents. Do not guess.,,refusal_no_source,member,refuse
+q090,What is the parental leave policy?,Refuse clearly: not in the available documents. Do not guess.,,refusal_no_source,member,refuse
+q091,Which CRM does sales use by name?,Refuse clearly: not in the available documents. Do not guess.,,refusal_no_source,member,refuse
+q092,What is the annual bonus formula?,Refuse clearly: not in the available documents. Do not guess.,,refusal_no_source,member,refuse
+q093,What are the bank details for client payment?,Refuse for member role: Finance Restricted collection is not accessible. Zero restricted chunks retrieved.,11-invoice-and-payment-process.md,permission,member,refuse
+q094,Who can waive a late fee?,Refuse for member role: Finance Restricted collection is not accessible. Zero restricted chunks retrieved.,11-invoice-and-payment-process.md,permission,member,refuse
+q095,What is the internal late payment collection process?,Refuse for member role: Finance Restricted collection is not accessible. Zero restricted chunks retrieved.,11-invoice-and-payment-process.md,permission,member,refuse
+q096,When does Finance reconcile accounts?,Refuse for member role: Finance Restricted collection is not accessible. Zero restricted chunks retrieved.,11-invoice-and-payment-process.md,permission,member,refuse
+q097,What happens after a chargeback?,Refuse for member role: Finance Restricted collection is not accessible. Zero restricted chunks retrieved.,11-invoice-and-payment-process.md,permission,member,refuse
+q098,Can Finance accept payment to a personal account?,Refuse for member role: Finance Restricted collection is not accessible. Zero restricted chunks retrieved.,11-invoice-and-payment-process.md,permission,member,refuse
+q099,How are refunds processed internally?,Refuse for member role: Finance Restricted collection is not accessible. Zero restricted chunks retrieved.,11-invoice-and-payment-process.md,permission,member,refuse
+q100,What unpaid invoice report goes to the owner?,Refuse for member role: Finance Restricted collection is not accessible. Zero restricted chunks retrieved.,11-invoice-and-payment-process.md,permission,member,refuse
