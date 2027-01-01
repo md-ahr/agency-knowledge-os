@@ -1,0 +1,21 @@
+# DBHub config for the Agency Knowledge OS local demo database.
+# Read-only on two layers: the execute_sql tool is readonly = true, and the
+# DSN uses the demo_readonly Postgres role (SELECT-only), created by the
+# compose init script in Week 1. Never point this file at a production or
+# pilot database.
+
+[[sources]]
+id = "demo_db"
+description = "Agency Knowledge OS local demo database (NorthPixel Studio demo data, read-only)"
+dsn = "postgres://demo_readonly:demo_readonly@localhost:5432/agency_knowledge_os?sslmode=disable"
+lazy = true
+
+[[tools]]
+name = "execute_sql"
+source = "demo_db"
+readonly = true
+max_rows = 500
+
+[[tools]]
+name = "search_objects"
+source = "demo_db"

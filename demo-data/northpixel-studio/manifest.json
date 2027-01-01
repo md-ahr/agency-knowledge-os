@@ -1,0 +1,89 @@
+{
+  "organization": "NorthPixel Studio (fictional demo agency)",
+  "documents": [
+    {
+      "file": "01-agency-onboarding-guide.md",
+      "title": "Agency Onboarding Guide",
+      "collection": "General SOPs",
+      "access": "member_read",
+      "words": 361
+    },
+    {
+      "file": "02-client-onboarding-checklist.md",
+      "title": "Client Onboarding Checklist",
+      "collection": "General SOPs",
+      "access": "member_read",
+      "words": 303
+    },
+    {
+      "file": "03-web-project-delivery-sop.md",
+      "title": "Web Project Delivery SOP",
+      "collection": "General SOPs",
+      "access": "member_read",
+      "words": 304
+    },
+    {
+      "file": "04-qa-and-release-checklist.md",
+      "title": "QA and Release Checklist",
+      "collection": "Engineering",
+      "access": "member_read",
+      "words": 299
+    },
+    {
+      "file": "05-design-handoff-process.md",
+      "title": "Design Handoff Process",
+      "collection": "General SOPs",
+      "access": "member_read",
+      "words": 250
+    },
+    {
+      "file": "06-engineering-code-review-guide.md",
+      "title": "Engineering Code Review Guide",
+      "collection": "Engineering",
+      "access": "member_read",
+      "words": 253
+    },
+    {
+      "file": "07-sales-discovery-and-proposal-process.md",
+      "title": "Sales Discovery and Proposal Process",
+      "collection": "Sales",
+      "access": "member_read",
+      "words": 278
+    },
+    {
+      "file": "08-pricing-and-scope-policy.md",
+      "title": "Pricing and Scope Policy",
+      "collection": "Sales",
+      "access": "member_read",
+      "words": 268
+    },
+    {
+      "file": "09-support-and-maintenance-policy.md",
+      "title": "Support and Maintenance Policy",
+      "collection": "General SOPs",
+      "access": "member_read",
+      "words": 273
+    },
+    {
+      "file": "10-hr-leave-and-remote-work-policy.md",
+      "title": "HR Leave and Remote Work Policy",
+      "collection": "People",
+      "access": "member_read",
+      "words": 303
+    },
+    {
+      "file": "11-invoice-and-payment-process.md",
+      "title": "Invoice and Payment Process",
+      "collection": "Finance Restricted",
+      "access": "owner_admin_only",
+      "words": 282
+    },
+    {
+      "file": "12-incident-and-escalation-process.md",
+      "title": "Incident and Escalation Process",
+      "collection": "Engineering",
+      "access": "member_read",
+      "words": 280
+    }
+  ]
+}
